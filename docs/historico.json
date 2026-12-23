@@ -1,5 +1,11 @@
 [
   {
+    "data_iso": "2026-12-23",
+    "data": "23/12/2026",
+    "quantidade": 3,
+    "docx_link": "https://github.com/MarquesFernanda/dou-monitor-mdic/blob/main/reports/relatorio_dou_mdic_2026-12-23.docx"
+  },
+  {
     "data_iso": "2026-12-22",
     "data": "22/12/2026",
     "quantidade": 7,
@@ -172,11 +178,5 @@
     "data": "25/09/2026",
     "quantidade": 6,
     "docx_link": "https://github.com/MarquesFernanda/dou-monitor-mdic/blob/main/reports/relatorio_dou_mdic_2026-09-25.docx"
-  },
-  {
-    "data_iso": "2026-09-24",
-    "data": "24/09/2026",
-    "quantidade": 7,
-    "docx_link": "https://github.com/MarquesFernanda/dou-monitor-mdic/blob/main/reports/relatorio_dou_mdic_2026-09-24.docx"
   }
 ]
